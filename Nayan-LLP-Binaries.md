@@ -1,6 +1,6 @@
 Nayan LLP Binaries
 
-[<file name>-<branch>-<commit name>]
+[{file name}-{branch}-{commit name}]
 
 [nayan_llp-master-PID gains reset to default values for all systems](https://drive.google.com/a/aus.co.in/file/d/0B9Tns70atqNaRlJBdGZTaGRTZk0/view?usp=sharing)
 
